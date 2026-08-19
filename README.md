@@ -1,2 +1,2 @@
-# LLM-applications
-You're right 😅 — you meant **under 350 characters**.  **GitHub description:**  > AI Resume Analyzer is a Python-based LLM project that analyzes resumes and generates an ATS score, summary, strengths, and weaknesses. It uses Google Gemini to provide AI-powered feedback and helps job seekers improve their resumes for better ATS performance.
+AI Resume Analyzer is a simple Python-based project that uses a Large Language Model (LLM) to analyze resumes and provide useful feedback. The main purpose of this project is to help students, freshers, and job seekers understand how strong their resume is and how it can be improved.
+The project takes the resume text as input and sends it to an AI model for analysis. The model checks the resume from an Applicant Tracking System (ATS) point of view and provides an ATS score between 0 and 100.
